@@ -1,0 +1,38 @@
+# Delphi compilados e temporários
+*.exe
+*.dll
+*.bpl
+*.bpi
+*.dcp
+*.dcu
+*.dpu
+*.map
+*.drc
+*.src
+*.identcache
+*.tvsconfig
+*.local
+*.stat
+*.dproj.desktop
+*.cbk
+*.~*
+
+# Pastas de build
+Win32/
+Win64/
+Linux32/
+Linux64/
+OSX32/
+OSX64/
+__history/
+__recovery/
+
+# Backup automático do Delphi
+*_backup/
+
+# Arquivos de projeto pessoal/IDE
+*.dsk
+*.todo
+
+# Crashreport
+*.elf
